@@ -1,0 +1,10 @@
+build/
+*.exe
+*.pdb
+*.lnk
+*.flag
+*.log
+*.zip
+settings.txt
+weixin-path.txt
+.vs/
